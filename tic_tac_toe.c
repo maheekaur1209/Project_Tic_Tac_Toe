@@ -62,3 +62,34 @@ int main()
             turn--;
             continue;
         }
+row = (choice - 1) / 3;
+        col = (choice - 1) % 3;
+
+        if(board[row][col] == 'X' ||
+           board[row][col] == 'O')
+        {
+            printf("Position already occupied! Try again.\n");
+            turn--;
+            continue;
+        }
+
+        board[row][col] = player;
+
+        if(checkWin())
+        {
+            display();
+            printf("\nPlayer %c wins!\n", player);
+            return 0;
+        }
+
+        if(player == 'X')
+            player = 'O';
+        else
+            player = 'X';
+    }
+
+    display();
+    printf("\nGame Draw!\n");
+
+    return 0;
+}

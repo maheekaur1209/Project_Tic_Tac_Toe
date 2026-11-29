@@ -31,3 +31,34 @@ int checkWin()
            board[1][i] == board[2][i])
             return 1;
     }
+if(board[0][0] == board[1][1] &&
+       board[1][1] == board[2][2])
+        return 1;
+
+    if(board[0][2] == board[1][1] &&
+       board[1][1] == board[2][0])
+        return 1;
+
+    return 0;
+}
+
+int main()
+{
+    int choice, row, col;
+    char player = 'X';
+
+    printf("===== TIC TAC TOE =====\n");
+
+    for(int turn = 0; turn < 9; turn++)
+    {
+        display();
+
+        printf("\nPlayer %c, enter position (1-9): ", player);
+        scanf("%d", &choice);
+
+        if(choice < 1 || choice > 9)
+        {
+            printf("Invalid position! Try again.\n");
+            turn--;
+            continue;
+        }

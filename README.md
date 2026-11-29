@@ -67,9 +67,9 @@ Project_Tic_Tac_Toe/
 
 | S.No. | Name | Roll Number |
 |---|---|---|
-| 1 | [Team Leader Name] | [Roll Number] |
-| 2 | [Member 2 Name] | [Roll Number] |
-| 3 | [Member 3 Name] | [Roll Number] |
+| 1 | [MAHEE KAUR] | [26CSU001] |
+| 2 | [NISHTHA] | [26CSU013] |
+| 3 | [BHAVYA SHARMA] | [26CSU428] |
 
 ## 8. Repository
 This repository contains the source code, project documentation, and output screenshots for our FOCP-I mini project.
